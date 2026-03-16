@@ -1,0 +1,28 @@
+# ============================================================
+# Potato Disease Detection System - Requirements
+# Compatible with Python 3.11+ | CPU-only | Windows
+# ============================================================
+
+# Deep Learning Framework
+tensorflow==2.15.0          # Latest stable TF with Keras built-in
+
+# Image Processing
+opencv-python==4.9.0.80     # Computer vision library
+Pillow==10.2.0               # Image handling (PIL fork)
+
+# Numerical Computing
+numpy==1.26.4                # Array operations (TF compatible version)
+
+# Data Visualization
+matplotlib==3.8.3            # Plotting training curves
+
+# Web Backend
+fastapi==0.110.0             # REST API framework
+uvicorn==0.27.1              # ASGI server for FastAPI
+python-multipart==0.0.9      # File upload support for FastAPI
+
+# Web Frontend
+streamlit==1.32.0            # Interactive UI framework
+
+# HTTP Client (for testing API from Streamlit)
+requests==2.31.0             # HTTP requests library
